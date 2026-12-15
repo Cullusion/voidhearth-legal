@@ -1,6 +1,6 @@
 # Privacy Policy — Void Hearth
 
-**Effective date:** 2026-05-17  
+**Effective date:** 2026-12-15  
 **Developer:** Cullusion  
 **App:** Void Hearth (Android)  
 **Contact:** [support@dxmcompliance.com](mailto:support@dxmcompliance.com)
@@ -9,7 +9,7 @@
 
 ## 1. Overview
 
-Void Hearth is an idle incremental game. Your game progress is saved locally on your device. We do not require account creation, and we do not sell your personal data to third parties.
+Void Hearth is an idle incremental game. Your game progress is saved on your device, with an automatic cloud backup described in Section 4. We do not require account creation, and we do not sell your personal data to third parties.
 
 This policy describes the data collected by third-party SDKs integrated into the app and how that data is used.
 
@@ -32,7 +32,7 @@ Void Hearth displays optional rewarded advertisements provided by Google AdMob.
 - **Privacy policy:** [https://policies.google.com/privacy](https://policies.google.com/privacy)
 
 ### RevenueCat
-In-app purchases (the Eternal Warden Pack) are managed by RevenueCat.
+The optional in-app purchase (the Hearth Keeper Pack) is managed by RevenueCat.
 
 - **Data collected:** Purchase receipt data, a randomly generated user ID, device type, and purchase timestamps. RevenueCat does not collect payment card numbers (those are handled entirely by Google Play).
 - **Purpose:** To verify and restore purchases.
@@ -63,7 +63,7 @@ We use Firebase Cloud Messaging to deliver optional push notifications.
 
 ## 4. Data Storage
 
-All game save data is stored locally on your device using Android's local storage. No save data is transmitted to our servers.
+Game save data is stored on your device. Void Hearth also automatically uploads a copy of your save to Firebase Realtime Database (Google), stored under a randomly generated recovery code shown in Settings. No account or login is required. The backup lets you restore progress on another device; anyone with the recovery code can restore that save, so treat the code like a password. The backup contains only game state (resource counts, settings, progress flags), never your name, email, or other personally identifying information. To have a cloud save deleted, send its recovery code to the address in Section 9.
 
 ---
 
@@ -75,7 +75,7 @@ Void Hearth is not directed at children under the age of 13. We do not knowingly
 
 ## 6. Data Retention
 
-We do not store personal data on our own servers. Data retained by third-party services is subject to their respective retention policies (see links above).
+We do not run our own servers or store personal data. Cloud save backups are kept in Firebase until you ask us to delete them. Data retained by third-party services is subject to their respective retention policies (see links above).
 
 ---
 
